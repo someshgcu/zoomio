@@ -6,7 +6,7 @@ import { Center, Float, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import ModelStage from "@/components/three/ModelStage";
 
-const MODEL_PATH = "/models/bento-ai-orb.glb";
+const MODEL_PATH = "/models/bento-ai-orb-opt.glb";
 
 function OrbModel() {
   const { scene } = useGLTF(MODEL_PATH);

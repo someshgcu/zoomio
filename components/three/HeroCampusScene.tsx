@@ -5,7 +5,7 @@ import { Center, Float, Html, OrbitControls, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import ModelStage from "@/components/three/ModelStage";
 
-const MODEL_PATH = "/models/hero-campus.glb";
+const MODEL_PATH = "/models/hero-campus-opt.glb";
 
 interface Hotspot {
   id: string;

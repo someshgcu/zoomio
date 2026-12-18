@@ -6,7 +6,7 @@ import { Center, Float, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import ModelStage from "@/components/three/ModelStage";
 
-const MODEL_PATH = "/models/step-phone.glb";
+const MODEL_PATH = "/models/step-phone-opt.glb";
 
 function PhoneModel() {
   const { scene } = useGLTF(MODEL_PATH);
