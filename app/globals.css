@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #09101d;
+  --color-surface: #131e32;
+  --color-border-steel: #2e4365;
+  --color-accent: #ff4d4d;
+  --color-ink: #f8fafc;
+  --color-ink-muted: #94a3b8;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #09101d;
+  --bg-surface: #131e32;
+  --border-steel: rgba(46, 67, 101, 0.25);
+  --accent-coral: #ff4d4d;
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(255, 77, 77, 0.25);
+  color: #f8fafc;
+}
+
+@keyframes zoomio-pan {
+  0% {
+    transform: scale(1.08) translateX(-2.5%);
+  }
+  50% {
+    transform: scale(1.08) translateX(2.5%);
+  }
+  100% {
+    transform: scale(1.08) translateX(-2.5%);
+  }
+}
+
+.animate-zoomio-pan {
+  animation: zoomio-pan 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
